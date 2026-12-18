@@ -1,0 +1,13 @@
+{
+  "name": "ring5-lossy",
+  "topology": "../topologies/ring5-lossy.json",
+  "protocol": { "type": "dv", "infinity": 16, "periodMs": 30000 },
+  "seed": 7,
+  "runs": 30,
+  "horizonMs": 1200000,
+  "events": [
+    { "atMs": 300000, "type": "linkDown", "a": 0, "b": 1 },
+    { "atMs": 600000, "type": "linkUp", "a": 0, "b": 1 },
+    { "atMs": 900000, "type": "setCost", "a": 3, "b": 4, "cost": 1 }
+  ]
+}

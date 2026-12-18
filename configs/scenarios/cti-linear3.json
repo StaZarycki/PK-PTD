@@ -1,0 +1,18 @@
+{
+  "name": "count-to-infinity-linear",
+  "topology": "../topologies/linear3.json",
+  "protocol": {
+    "type": "dv",
+    "infinity": 16,
+    "periodMs": 30000,
+    "triggeredUpdates": false,
+    "splitHorizon": false,
+    "poisonedReverse": false
+  },
+  "seed": 1,
+  "runs": 30,
+  "horizonMs": 900000,
+  "events": [
+    { "atMs": 300000, "type": "linkDown", "a": 1, "b": 2 }
+  ]
+}

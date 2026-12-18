@@ -1,0 +1,8 @@
+{
+  "nodes": 3,
+  "names": ["A", "B", "C"],
+  "links": [
+    { "a": 0, "b": 1, "cost": 1, "delayMs": 10, "loss": 0.0 },
+    { "a": 1, "b": 2, "cost": 1, "delayMs": 10, "loss": 0.0 }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "nodes": 5,
+  "links": [
+    { "a": 0, "b": 1, "cost": 1, "delayMs": 10, "jitterMs": 20, "loss": 0.1 },
+    { "a": 1, "b": 2, "cost": 2, "delayMs": 15, "jitterMs": 20, "loss": 0.1 },
+    { "a": 2, "b": 3, "cost": 1, "delayMs": 10, "jitterMs": 20, "loss": 0.1 },
+    { "a": 3, "b": 4, "cost": 3, "delayMs": 20, "jitterMs": 20, "loss": 0.1 },
+    { "a": 4, "b": 0, "cost": 1, "delayMs": 10, "jitterMs": 20, "loss": 0.1 }
+  ]
+}

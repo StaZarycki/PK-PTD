@@ -1,0 +1,9 @@
+# Build outputs
+/ptdsim
+/ptdsim.exe
+*.test
+*.out
+
+# Simulation outputs
+/results/
+/trace*.txt

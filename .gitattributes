@@ -1,0 +1,5 @@
+# Keep LF line endings on every platform so that traces and test fixtures
+# compare byte for byte between Windows and Linux checkouts.
+* text=auto eol=lf
+*.pdf binary
+*.png binary
